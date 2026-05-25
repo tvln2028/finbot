@@ -11,7 +11,7 @@ class Settings(BaseSettings):
     serpapi_api_key: str = ""
 
     # ── SQLite ────────────────────────────────────────────
-    sqlite_db_path: str = ".data/finance_agent.db"
+    sqlite_db_path: str = "/home/data/finance_agent.db"
 
     model_config = SettingsConfigDict(
         env_file=".env",

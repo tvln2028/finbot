@@ -80,4 +80,4 @@ def run_agent(query: str, thread_id: str) -> str:
                 texts.append(item.get("text", ""))
         return "\n".join(texts).strip()
 
-    return str(content)
+    return str(content)
